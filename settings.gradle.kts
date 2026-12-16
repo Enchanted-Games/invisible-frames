@@ -9,13 +9,13 @@ pluginManagement {
         maven("https://maven.parchmentmc.org") { name = "ParchmentMC" }
     }
     plugins {
-        kotlin("jvm") version "2.1.21"
+        kotlin("jvm") version "2.5.0"
     }
 }
 
 plugins {
     id("dev.kikugie.stonecutter") version "0.9.2"
-    id("org.gradle.toolchains.foojay-resolver-convention") version "0.9.0"
+    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
 
 stonecutter {
@@ -31,8 +31,9 @@ stonecutter {
         ver("26.1", "fabric", "neoforge")
         ver("26.2", "fabric", "neoforge")
         ver("26.3", "fabric", "neoforge")
+        ver("26.4", "fabric", "neoforge")
 
-        vcsVersion = "26.3-fabric"
+        vcsVersion = "26.4-fabric"
     }
 }
 
